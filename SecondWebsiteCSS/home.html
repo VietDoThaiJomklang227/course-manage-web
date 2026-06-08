@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>  
+
+<body class="homepage">
+    <div class="container">
+
+        <!--------------------------Header and Navigation-------------------------->
+        <header class="header">
+            <a href="#">
+            <img src="images\logo.png" alt="Logo">
+            <h1>OOOTube</h1>
+            </a>
+        </header>
+        <nav class="navbar">
+            <ul>
+                <li><a class="active" href="home.html">Home</a></li>
+                <li><a  href="index.html">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <form class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+        </nav>  
+
+        <!-------------------------Main content (Login Form)-->
+        <div class="main-content">
+            <div class="login-container">
+                <form class="login-form" action="#" method="POST">
+                     <img src="images/logo.png" alt="Logo">
+                <h1>Sign In</h1>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <a href="#">Forgot your password?</a>
+                </form>
+            </div>
+        </div>
+          <!----------------Sidebar information--------------------------->
+            <div class="sidebar">
+                <h3> Subscriptions ></h3>
+                <a href="#"><div class="card othercard" style="height:60px;">CourseA</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">CourseB</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">CourseC</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">CourseD</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">CourseE</div></a>
+                <h3> You ></h3>
+                <a href="#"><div class="card othercard" style="height:60px;">Management</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">History <i class="fa fa-history" aria-hidden="true"></i></div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Progress</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Letterbox</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Bookmarked</div></a><br>
+                <h3> Explore</h3>
+                <a href="#"><div class="card othercard" style="height:60px;">News</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Recently Added</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Image</div></a><br>
+                <h3> More</h3>
+                <a href="#"><div class="card othercard" style="height:60px;">Image</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Image</div></a>
+                <a href="#"><div class="card othercard" style="height:60px;">Image</div></a><br>
+            </div>
+
+
+         <!-----------------Advertisement Section----------------------->
+            <aside class="ads" role="complementary" aria-label="Advertisement">
+                <button class="ad-close" aria-label="Close advertisement">&times;</button>
+                <a class="ad-link" href="#" target="_blank" rel="noopener" data-ad-id="mock-1">
+                    <img src="images/ad_1.png" alt="Free Ielts course avalible today" loading="lazy" width="300" height="250">
+                    <div class="ad-content">
+                        <h4>Learn Ielts</h4>
+                            <p>Free preview — start today.</p>
+                        <span class="ad-cta">Explore</span>
+                    </div>
+                </a>
+            </aside>
+
+            <!-------------Navbar Above Footer Section------------------------>
+            <nav class="social-nav" aria-label="Social links">
+                <div class="social-nav__panel social-nav__intro card">
+                    <img src="images/logo.png" alt="Logo">
+                    <p>OOOTUbe is a company the guaranteed to blah blah blah and blah blah. </p>
+                </div>
+                <div class="social-nav__panel social-nav__links">
+                    <h4>Follow us:</h4>
+                    <ul>
+                        <li><a href="#" aria-label="General"><i class="fa fa-globe"></i></a></li>
+                        <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#"><p>Privacy Policy</p></a></li>
+                        <li><a href="#"><p>Terms of Services</p></a></li>
+                        <li><a href="#"><p>Lawyer's Corner</p></a></li>
+                    </ul>
+                </div>
+
+            </nav>
+    
+
+    <!----------------------Footer----------------------->
+        <footer class="footer">
+            <p>&copy; OOOTube Company & co. All rights reserved.</p>
+         </footer>
+
+</body>
+</html>

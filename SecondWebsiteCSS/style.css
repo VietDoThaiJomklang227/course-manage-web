@@ -1,0 +1,802 @@
+* {
+
+/* Contact form styles */
+.about-container .contact-form {
+  max-width: 720px;
+  margin: 1.25rem auto;
+  padding: 1.25rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e6eef6;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(18, 24, 30, 0.06);
+  font-family: inherit;
+}
+
+.about-container .contact-form label {
+  display: block;
+  margin: 0.6rem 0 0.25rem;
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.about-container .contact-form input,
+.about-container .contact-form select,
+.about-container .contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.95rem;
+  color: #0f172a;
+}
+
+.about-container .contact-form input:focus,
+.about-container .contact-form select:focus,
+.about-container .contact-form textarea:focus {
+  border-color: #7fa6c3;
+  box-shadow: 0 0 0 3px rgba(127,166,195,0.12);
+  outline: none;
+}
+
+.about-container .contact-form button[type="submit"] {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  background: #2a2f36;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.about-container .contact-form button[type="submit"]:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* Small devices: tighten spacing */
+@media (max-width: 520px) {
+  .about-container .contact-form {
+    padding: 1rem;
+    margin: 1rem;
+  }
+}
+/* Hide sidebar children on contact page but keep the sidebar element visible */
+.contactpage .sidebar > * {
+  display: none;
+}
+
+  box-sizing: border-box;
+}
+
+.homepage .sidebar {
+  display: block;
+  border-right: 1px solid #5a6476;
+}
+
+.homepage .sidebar > * {
+  display: none;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(12, [col-start] 1fr);
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+   "header header header header header header header header header header header header"
+    "nav nav nav nav nav nav nav nav nav nav nav nav"
+    "sidebar sidebar main main main main main main main main main main"
+    "ads ads social-nav social-nav social-nav social-nav social-nav social-nav social-nav social-nav social-nav social-nav"
+    "footer footer footer footer footer footer footer footer footer footer footer footer";
+}
+
+
+
+nav ul {
+  list-style:none;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav{
+  display:flex;
+  justify-content: space-between;
+}
+
+
+/* Mobile first */
+.container > * {
+  border: none;
+  background-color: #2a2f36;
+  padding:10px;
+  grid-column: col-start / span 12;
+  grid-row: auto;
+  margin: 0;
+  color:white;
+}
+
+.header,
+.navbar {
+  border-bottom: 1px solid #5a6476;
+}
+
+body:not(.homepage) .sidebar {
+  border-right: 1px solid #5a6476;
+}
+
+.social-nav {
+  border: 1px solid #5a6476;
+  border-bottom: none;
+}
+
+@media (min-width: 576px) {
+  .sidebar  { grid-area: sidebar; }
+  
+  .main-content { grid-area: main; }
+  .footer   { grid-area: footer; }
+  .ads { grid-area:ads;}
+  .social-nav{ grid-area: social-nav;}
+  nav ul{ 
+    display: flex;
+    justify-content:center;
+  }
+  ul li a{
+    padding: 14px 20px;
+  }
+  
+}
+
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition:0.5s ;
+}
+
+ul li a:hover {
+  background-color: #4a515f;
+  border-radius: 20px;
+}
+
+.navbar ul li a.active,
+.navbar ul li a.active:hover {
+  background-color: #4a515f;
+  color: white;
+  border-radius: 20px;
+}
+
+.social-nav .legal ul {
+  padding: 0;
+  margin: 0;
+  display: block;
+  text-align: center;
+}
+
+.social-nav .legal li {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.social-nav .legal a {
+  display: inline;
+  padding: 0;
+  text-align: center;
+  background: transparent;
+  border-radius: 0;
+}
+
+.social-nav .legal a:hover {
+  background: transparent;
+  text-decoration: none;
+  color: white;
+}
+
+/* Ensure any paragraph inside the link also turns white on hover */
+.social-nav .legal a:hover p {
+  color: white;
+}
+
+.social-nav .legal h4 {
+  text-align: center;
+  margin: 0 0 0.5rem;
+}
+
+/* Do not change the intro paragraph color on hover - stronger specificity to override other hover rules */
+.social-nav .social-nav__intro p:hover {
+  color: inherit !important;
+}
+
+/* Ensure each social-nav panel has consistent padding and no extra margins */
+.social-nav__panel,
+.social-nav .legal {
+  padding: 16px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.social-nav {
+  gap: 20px; /* consistent spacing between columns */
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+.navbar input[type=text] {
+  padding: 10px 12px;
+  font-size: 16px;
+  height: 40px;
+  margin: 0;
+  border: 1px solid #555;
+  border-radius: 6px 0 0 6px;
+}
+.navbar input[type=text]:focus {
+  border: 2px solid #555;
+  outline: none;
+}
+
+form.search-container {
+  display: flex;
+  align-items: stretch;
+}
+
+form.search-container input[type=text] {
+  margin: 0;
+  height: 40px;
+}
+
+form.search-container button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  height: 40px;
+  font-size: 16px;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  background-color: #4a515f;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .navbar ul {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+  }
+  .navbar ul li {
+    display: block;
+    margin: 0;
+  }
+  .navbar ul li a {
+    display: block;
+    width: 100%;
+    padding: 10px 16px;
+    text-align: center;
+  }
+  .search-container {
+    width: 100%;
+    margin-top: 12px;
+    justify-content: stretch;
+  }
+  .search-container input[type=text] {
+    width: 100%;
+    margin: 0 0 8px;
+    float: none;
+  }
+  .search-container button {
+    width: 100%;
+    margin-right: 0;
+  }
+  .social-nav__intro img {
+    width: 48px;
+    margin-bottom: 0.75rem;
+    margin-right: 0;
+  }
+  .social-nav__links {
+    align-items: center;
+    text-align: center;
+  }
+  .social-nav__links ul { gap:0.5rem; justify-content: center; }
+  .social-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .social-nav__panel,
+  .social-nav .legal {
+    width: 100%;
+  }
+  .social-nav .legal ul {
+    text-align: center;
+  }
+}
+
+form.search-container button:hover {
+  background-color: #5a6476;
+}
+
+.login-container {
+  width: min(100%, 920px);
+  max-width: 100%;
+  min-height: 640px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  padding: 4rem;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+.about-container {
+  width: 100%;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login-form h1,
+.login-form h2 {
+  margin: 0;
+  color: #111827;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  text-align: center;
+  letter-spacing: -0.03em;
+}
+
+.login-form img {
+  display: block;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.5rem;
+}
+
+img[alt="Logo"] {
+  width: 70px;
+  height: 70px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.18);
+}
+
+.login-form button {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: none;
+  border-radius: 14px;
+  background-color: #4a515f;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.login-form button:hover {
+  background-color: #2d3748;
+  transform: translateY(-1px);
+}
+
+.login-form button:active {
+  transform: translateY(0);
+}
+
+.fakeimg {
+  background-color: #2a2f36;
+  width: 100%;
+  padding: 20px;
+  border-bottom: #2a2f36 1px solid;
+  transition:0.5s;
+}
+.fakeimg:hover{
+    border-radius: 20px;
+    background-color: #4a515f;
+    cursor: pointer;
+}
+
+
+.header{
+    background-color: #434b59;
+    color: white;
+    grid-row: inherit;
+    display: flex;
+
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(12, [col-start] 1fr);
+}
+.header h1 {
+  margin: 20px 20px;
+  padding: 0;
+  display: baseline;
+  clear: both;
+}
+
+.main-content{
+  flex: 70%;
+  background-color: #2a2f36;
+  color:white;
+  padding: 20px;
+  
+}
+
+.main-container{
+  display: grid;
+  grid-template-columns:repeat(2, [col-start] 1fr);
+  grid-gap: 10px;
+  position: relative;
+}
+
+.main-container h2 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 1rem 0;
+  background-color: #2a2f36;
+  border-bottom-right-radius: 16px;
+  grid-row: auto;
+}
+
+.sidebar h3{
+    padding: 10px;
+    border-bottom: #5a6476 1px solid;
+    transition:0.5s;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.sidebar h3:hover{
+    border-radius: 0;
+    background-color: transparent;
+    cursor: default;
+}
+
+.sidebar .warning-icon {
+    margin-left: 0.5rem;
+    color: #f59e0b;
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+img{
+    width: 70px;
+    height: 70px;
+    display:flex;
+}
+
+.main-content img,
+.about-container img {
+    height: auto;
+    display: block;
+    max-width: 100%;
+    margin: 1rem auto 0;
+    border-radius: 16px;
+}
+
+body:not(.homepage) .main-content img,
+body:not(.homepage) .about-container img {
+    width: auto;
+}
+
+.note {
+    color: #a2adc2;
+    text-align: center;
+    display: block;
+    width: 100%;
+    margin: 0.5rem auto 1.5rem;
+}
+
+.short-desc img {
+    display: block;
+    width: 80px;
+    height: auto;
+    margin-bottom: 12px;
+}
+.short-desc p {
+    margin: 0;
+}
+ a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+
+.header a{
+    display: flex;
+    align-items: center;
+}
+
+.div{
+    display: flex;
+    overflow: hidden;
+}
+
+.card {
+  /* Add shadows to create the "card" effect */
+  
+  transition: 0.3s;
+  background-color: #8993a1;
+  border-radius: 20px;
+  width: 100%;
+  padding: 20px;
+  border-bottom: #2a2f36 1px solid;
+  text-overflow: hidden;
+}
+
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+    border-radius: 20px;
+    background-color: #eceef4;
+    cursor: pointer;
+}
+
+.sidebar .card.othercard{
+    background-color: #2a2f36;
+    transition:0.5s;
+}
+
+.sidebar .card.othercard:hover{
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    background-color: #4a515f;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.ads{ 
+  width:100%;  /* Define your desired container size */
+  height: auto;
+  overflow: hidden;
+  position: relative;
+}
+.ads a{
+    object-fit: cover;
+    object-position: center;
+    padding: none;
+}
+.ads img{
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+footer{
+    background-color: #22262c;
+    color: white;
+    grid-row: inherit;
+    display: flex;
+    justify-content: center;
+}
+
+/* Page transition: fade between pages */
+html, body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+  transition: opacity 320ms ease, transform 320ms ease;
+  will-change: opacity, transform;
+}
+body.is-transitioning {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+}
+
+.ads button{
+  position: absolute;
+  top: 10px;
+  left: 210px;
+
+}
+
+.social-nav {
+  display:flex;
+  justify-content: space-between;
+  background-color: #22262c;
+
+/* Responsive ad image zoom when viewport changes (desktop <-> mobile)
+   The image scales via transform; because transition is enabled, changing
+   the media-query-applied transform will animate smoothly during resize. */
+.ads img {
+  transition: transform 500ms ease;
+  transform-origin: center center;
+  will-change: transform;
+  display: block;
+  transform: scale(1);
+}
+
+@media (max-width: 520px) {
+  /* Slight zoom on mobile so switching between mobile and desktop
+     produces a visible in/out animation */
+  .ads img {
+    transform: scale(1.06);
+  }
+}
+
+@media (max-width: 360px) {
+  /* Reduce zoom a bit on very small viewports to avoid cropping */
+  .ads img {
+    transform: scale(1.03);
+  }
+}
+  gap:1rem;
+  padding:0.75rem 1rem;
+  align-items:flex-start;
+  width:100%;
+}
+.social-nav__panel {
+  display:flex;
+  flex-direction:column;
+  gap:0.75rem;
+  flex:1 1 0;
+  min-width:0;
+  align-items: center;
+}
+.social-nav__panel.card,
+.social-nav__panel.social-nav__intro.card,
+.social-nav__panel.card:hover,
+.social-nav__panel.social-nav__intro.card:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  transform: none !important;
+  color: inherit !important;
+  cursor: default !important;
+}
+.social-nav__intro {
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  justify-items: center;
+  text-align: center;
+}
+.social-nav__links {
+  align-items:center;
+  text-align:center;
+}
+.social-nav__intro p {
+  margin:0;
+  line-height:1.5;
+}
+.social-nav__intro img {
+  display:block;
+  width: 70px;
+  height: auto;
+  margin:0;
+}
+.social-nav__links h4 {
+  margin:0;
+  font-size:1rem;
+}
+.social-nav ul {
+  list-style:none;
+  display:flex;
+  gap:0.75rem;
+  margin:0;
+  padding:0;
+}
+.social-nav a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:36px;
+  height:36px;
+  color:#fff;
+  background:#333;
+  border-radius:6px;
+  text-decoration:none;
+}
+.social-nav a:hover{ background:#555; color:#fff; transform:translateY(-2px); }
+.social-nav i { font-size:16px; }
+
+
+
+
+.ads {
+  position: relative;
+  max-width: 320px;
+  background:#fff;
+  color:#111;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+.ads .ad-link {
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  color:inherit;
+}
+.ads img{
+  width: 80px;
+  height:80px;
+  object-fit:cover;
+  border-radius:8px;
+  flex:0 0 96px;
+}
+.ad-content h4{ margin:0 0 6px; font-size:1rem; color:#111; }
+.ad-content p{ margin:0 0 8px; font-size:0.85rem; color:#444; }
+.ad-cta{
+  display:inline-block;
+  padding:6px 10px;
+  background:#0077cc;
+  color:#fff;
+  border-radius:8px;
+  font-weight:600;
+}
+.ad-close{
+  position:absolute;
+  top:8px;
+  right:8px;
+  background:transparent;
+  border:none;
+  font-size:18px;
+  cursor:pointer;
+  color:#666;
+  padding:4px;
+}
+@media (max-width:520px){
+  .ads { max-width:100%; }
+  .ads .ad-link { flex-direction:row; gap:10px; }
+  .ads img { width:72px; height:72px; flex:0 0 72px; }
+}
+
+
+.social-nav p{
+  color:#667185;
+  size:10%;
+}
+
